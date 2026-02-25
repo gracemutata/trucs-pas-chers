@@ -1,0 +1,9 @@
+{
+    "require": {
+        "mpdf/qrcode": "^1.2",
+         "phpoffice/phpword": "dev-master"
+
+    }
+}
+    
+   
